@@ -1,22 +1,31 @@
 import pandas as pd
 from sklearn.neighbors import NearestNeighbors
 
-# Import Data
-data = pd.read_json("data.json")
+def recommend_files(data_path, user_behavior, n_recommendations=2):
+    """
+    Recommend files based on user behavior using K-Nearest Neighbors.
 
-# Prepare features
-features = data[["hour", "day", "size_kb", "frequency"]]
+    Parameters:
+        data_path (str): Path to the JSON file containing file metadata.
+        user_behavior (list): A list of features [hour, day, size_kb, frequency].
+        n_recommendations (int): Number of similar files to recommend.
 
-# Train KNN
-knn = NearestNeighbors(n_neighbors=2)
-knn.fit(features)
+    Returns:
+        list: Recommended file names.
+    """
+    # Import Data
+    data = pd.read_json(data_path)
 
-# Simulate current user behavior (e.g., it's 10 AM on Monday)
-current_behavior = [[10, 1, 400, 15]]  # [hour, day, size, frequency]
+    # Prepare features
+    features = data[["hour", "day", "size_kb", "frequency"]]
 
-# Find nearest neighbors
-distances, indices = knn.kneighbors(current_behavior)
+    # Train KNN
+    knn = NearestNeighbors(n_neighbors=n_recommendations)
+    knn.fit(features)
 
-# Recommend file names
-recommended_files = data.iloc[indices[0]]["file"].tolist()
-print("Recommended files:", recommended_files)
+    # Find nearest neighbors
+    distances, indices = knn.kneighbors([user_behavior])
+
+    # Recommend file names
+    recommended_files = data.iloc[indices[0]]["file"].tolist()
+    return recommended_files
