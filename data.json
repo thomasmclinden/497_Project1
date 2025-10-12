@@ -1,0 +1,162 @@
+[
+  {
+    "file": "report.docx",
+    "hour": 14,
+    "day": 3,
+    "type": "docx",
+    "size_kb": 350,
+    "frequency": 12
+  },
+  {
+    "file": "presentation.pptx",
+    "hour": 10,
+    "day": 2,
+    "type": "pptx",
+    "size_kb": 1200,
+    "frequency": 7
+  },
+  {
+    "file": "data.csv",
+    "hour": 9,
+    "day": 1,
+    "type": "csv",
+    "size_kb": 450,
+    "frequency": 18
+  },
+  {
+    "file": "budget.xlsx",
+    "hour": 16,
+    "day": 4,
+    "type": "xlsx",
+    "size_kb": 600,
+    "frequency": 10
+  },
+  {
+    "file": "summary.pdf",
+    "hour": 11,
+    "day": 5,
+    "type": "pdf",
+    "size_kb": 800,
+    "frequency": 4
+  },
+  {
+    "file": "meeting_notes.docx",
+    "hour": 15,
+    "day": 3,
+    "type": "docx",
+    "size_kb": 300,
+    "frequency": 9
+  },
+  {
+    "file": "sales_data.csv",
+    "hour": 13,
+    "day": 2,
+    "type": "csv",
+    "size_kb": 950,
+    "frequency": 20
+  },
+  {
+    "file": "draft.docx",
+    "hour": 8,
+    "day": 1,
+    "type": "docx",
+    "size_kb": 200,
+    "frequency": 6
+  },
+  {
+    "file": "training_manual.pdf",
+    "hour": 17,
+    "day": 4,
+    "type": "pdf",
+    "size_kb": 1500,
+    "frequency": 3
+  },
+  {
+    "file": "project_plan.xlsx",
+    "hour": 10,
+    "day": 2,
+    "type": "xlsx",
+    "size_kb": 725,
+    "frequency": 11
+  },
+  {
+    "file": "invoice_2023.pdf",
+    "hour": 12,
+    "day": 5,
+    "type": "pdf",
+    "size_kb": 400,
+    "frequency": 15
+  },
+  {
+    "file": "backup.zip",
+    "hour": 2,
+    "day": 7,
+    "type": "zip",
+    "size_kb": 20480,
+    "frequency": 1
+  },
+  {
+    "file": "team_schedule.xlsx",
+    "hour": 9,
+    "day": 1,
+    "type": "xlsx",
+    "size_kb": 560,
+    "frequency": 13
+  },
+  {
+    "file": "code_snippet.py",
+    "hour": 18,
+    "day": 3,
+    "type": "py",
+    "size_kb": 85,
+    "frequency": 5
+  },
+  {
+    "file": "research_notes.docx",
+    "hour": 14,
+    "day": 2,
+    "type": "docx",
+    "size_kb": 475,
+    "frequency": 8
+  },
+  {
+    "file": "product_catalog.pdf",
+    "hour": 16,
+    "day": 6,
+    "type": "pdf",
+    "size_kb": 1100,
+    "frequency": 6
+  },
+  {
+    "file": "logs.txt",
+    "hour": 3,
+    "day": 7,
+    "type": "txt",
+    "size_kb": 900,
+    "frequency": 2
+  },
+  {
+    "file": "summary_stats.csv",
+    "hour": 11,
+    "day": 2,
+    "type": "csv",
+    "size_kb": 510,
+    "frequency": 17
+  },
+  {
+    "file": "presentation_draft.pptx",
+    "hour": 15,
+    "day": 4,
+    "type": "pptx",
+    "size_kb": 950,
+    "frequency": 5
+  },
+  {
+    "file": "notes.md",
+    "hour": 13,
+    "day": 1,
+    "type": "md",
+    "size_kb": 120,
+    "frequency": 9
+  }
+]
